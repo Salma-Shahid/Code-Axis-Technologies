@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased bg-white text-brand-grey-900 dark:bg-brand-black dark:text-brand-white transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl sm:text-4xl font-bold tracking-tight;
+  }
+
+  .section-subtitle {
+    @apply text-brand-grey-700 dark:text-brand-grey-400 text-lg max-w-2xl;
+  }
+
+  .glass-card {
+    @apply bg-white/70 dark:bg-brand-grey-900/70 backdrop-blur-md border border-brand-grey-400/20 dark:border-brand-grey-700/50;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold
+           bg-brand-black text-brand-white dark:bg-brand-white dark:text-brand-black
+           hover:opacity-90 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-grey-400 focus:ring-offset-2 dark:focus:ring-offset-brand-black;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold
+           border-2 border-brand-black dark:border-brand-white text-brand-black dark:text-brand-white
+           hover:bg-brand-black hover:text-brand-white dark:hover:bg-brand-white dark:hover:text-brand-black
+           transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-grey-400 focus:ring-offset-2 dark:focus:ring-offset-brand-black;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-brand-grey-400/40 dark:border-brand-grey-700
+           bg-white dark:bg-brand-grey-900 text-brand-grey-900 dark:text-brand-white
+           placeholder:text-brand-grey-400 focus:outline-none focus:ring-2 focus:ring-brand-grey-700 dark:focus:ring-brand-grey-400
+           transition-all duration-200;
+  }
+}
